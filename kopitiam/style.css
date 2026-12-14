@@ -62,7 +62,7 @@ main { min-width: 0; }
 .menu button:hover, .menu button.has { background: var(--red); color: #fff; }
 .menu button:active { transform: scale(.94); }
 .menu button.has { font-size: 1.15rem; }
-.sample { padding: 1rem clamp(1.25rem, 4vw, 4rem); color: var(--soft); font-size: .95rem; }
+.sample { padding: 1rem 0; color: var(--soft); font-size: .95rem; }
 
 /* visit */
 .visit { background: var(--red); color: #fff; display: grid; grid-template-columns: 6fr 5fr; }
@@ -117,3 +117,33 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
   .slip { right: 0; left: 0; bottom: 0; width: 100%; border-width: 2px 0 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ===== Computers: one section per screen. Text and photos grow on big monitors. ===== */
+@media (min-width: 1021px) and (min-height: 540px) {
+  html { font-size: clamp(100%, min(1.1vw, 1.9svh), 170%); }
+  .page { grid-template-columns: 17rem minmax(0, 1fr); }
+  .open { min-height: calc(100svh - 168px); align-content: center; padding-block: 2rem; scroll-snap-align: start; }
+  .open h1 { font-size: clamp(2.7rem, min(6.2vw, 12svh), 6.4rem); }
+  .tiles { height: 168px; }
+  #menu > .menu { min-height: 100svh; border-top: 0; scroll-snap-align: start; }
+  .menu h2 { font-size: clamp(2rem, min(4.4vw, 7svh), 3.9rem); }
+  .menu ul { margin-top: clamp(.6rem, 2svh, 1.6rem); }
+  .menu li { padding-block: clamp(.3rem, 1.2svh, .95rem); }
+  .menu.tall .menu-photo { min-height: 0; }
+  .menu.tall .menu-list { align-self: center; padding-block: clamp(1rem, 3svh, 3rem) 5.5rem; }   /* the gap below is for the order slip */
+  .menu.wide { grid-template-rows: minmax(8rem, 1fr) auto; }
+  .menu.wide .menu-photo { position: relative; }
+  .menu.wide .menu-photo img { position: absolute; inset: 0; height: 100%; }
+  .menu.wide .menu-list { padding-block: clamp(1rem, 3svh, 2.6rem) 5.5rem; }
+  .menu.wide ul { columns: 2; column-gap: 3rem; }
+  .menu .sample { padding-bottom: 0; }
+  .visit { min-height: calc(100svh - 4rem); scroll-snap-align: start; }
+  .visit > div { padding-block: 2rem; }
+  .visit img { position: absolute; inset: 0; max-height: none; }
+  .visit { position: relative; }
+  .visit > img { left: auto; right: 0; width: 45.4%; }
+  .visit > div { grid-column: 1; }
+  .visit h2 { font-size: clamp(2.6rem, min(5.5vw, 10svh), 4.8rem); }
+  footer { height: 4rem; padding-block: 0; align-items: center; }
+  body:has(.slip:not([hidden])) footer { justify-content: flex-start; }
+}

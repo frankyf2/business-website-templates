@@ -129,3 +129,56 @@ footer :focus-visible { outline-color: var(--mark); box-shadow: none; }
   .send .btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ===== Computers: one section per screen. Text and photos grow on big monitors. ===== */
+@media (min-width: 1021px) and (min-height: 540px) {
+  html { font-size: clamp(100%, min(1.1vw, 1.9svh), 170%); }
+  :root { --head: round(3.4rem, 1px); --mast: round(5.4rem, 1px); --full: calc(100svh - var(--head)); --pad: clamp(1rem, 5svh, 4.5rem); --foot: round(4rem, 1px); }
+  html { scroll-padding-top: var(--head); }
+  .mast, .index, .lead, .row, .contact, footer { padding-inline: max(1.25rem, (100% - 80rem) / 2); }
+  .mast { height: var(--mast); padding-block: 0; align-items: center; }
+  .index { height: var(--head); align-items: center; }
+  h2 { font-size: clamp(1.7rem, min(3vw, 5svh), 2.6rem); }
+  main > section { min-height: var(--full); scroll-snap-align: start; align-content: center; }
+  main > section:not(.firm-photo) { padding-block: var(--pad); }
+  main > .lead { min-height: calc(var(--full) - var(--mast)); scroll-margin-top: 20rem; }
+  .lead h1 { font-size: clamp(2.5rem, min(5.3vw, 10svh), 5rem); }
+  .row { border-top: 0; }
+  /* filing year: heading and buttons on top, six months in a row */
+  #dates { grid-template-columns: minmax(0, 1fr); gap: clamp(.7rem, 2.4svh, 1.8rem); }
+  #dates .row-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
+  #dates .row-head > p { display: none; }
+  #dates h2 { white-space: nowrap; }
+  .who { flex-direction: row; margin: 0; gap: .2rem .6rem; }
+  .who button { margin: 0; }
+  .year { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .month { min-height: clamp(6rem, 19svh, 13rem); padding: clamp(.45rem, 1.4svh, 1rem) .8rem; }
+  .month ul { margin-top: clamp(.2rem, .9svh, .7rem); gap: clamp(.35rem, 1.2svh, .8rem); }
+  .month li { line-height: 1.3; }
+  .fine { margin-top: clamp(.5rem, 1.8svh, 1.2rem); max-width: none; }
+  .fees summary { padding-block: clamp(.6rem, 2.1svh, 1.4rem); }
+  .fees details > div { padding-bottom: clamp(.7rem, 2.4svh, 1.8rem); }
+  main > .firm-photo { padding: 0; position: relative; align-content: stretch; }
+  .firm-photo > img { position: absolute; inset: 0 auto 0 0; width: 41.667%; max-height: none; }
+  .firm-photo > div { grid-column: 2; padding: var(--pad) max(1.25rem, (100vw - 80rem) / 2) var(--pad) clamp(1.25rem, 5vw, 5rem); display: flex; flex-direction: column; justify-content: center; }
+  .firm-photo dl { margin-top: clamp(1rem, 3svh, 2rem); }
+  .inset { flex: 0 1 19rem; min-height: 0; margin-top: clamp(1rem, 3.4svh, 2.6rem); }
+  main > .contact { min-height: calc(var(--full) - var(--foot)); align-items: center; }
+  .contact input, .contact select { margin-bottom: clamp(.6rem, 2svh, 1.3rem); }
+  .contact textarea { margin-bottom: clamp(.8rem, 2.4svh, 1.4rem); }
+  footer { height: var(--foot); padding-block: 0; align-items: center; }
+}
+@media (min-width: 1021px) and (min-height: 540px) and (max-height: 800px) {
+  .inset { display: none; }                      /* no room on short screens */
+  .month .about { font-size: .86rem; margin-top: 0; }
+  .month h3, .month li { font-size: .95rem; }
+  #dates .fine { font-size: .86rem; }
+  .year { grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(0, 1.8fr); }   /* June has the most to say */
+  .contact textarea { height: clamp(3.8rem, 13svh, 7rem); }
+}
+@media (min-width: 1021px) and (min-height: 540px) and (max-height: 700px) {
+  :root { --pad: 1rem; --foot: round(3rem, 1px); }
+  .contact label { margin-bottom: .2rem; }
+  .contact input, .contact select { min-height: 2.6rem; padding-block: .35rem; margin-bottom: .55rem; }
+  .contact .btn { min-height: 2.75rem; }
+}

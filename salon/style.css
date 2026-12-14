@@ -123,3 +123,33 @@ footer dd { margin: .2rem 0 0; max-width: 30ch; overflow-wrap: anywhere; }
   .sign { font-size: clamp(3rem, 19vw, 7rem); line-height: .9; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+
+/* ===== Computers: one section per screen. Text and photos grow on big monitors. ===== */
+@media (min-width: 1021px) and (min-height: 540px) {
+  html { font-size: clamp(100%, min(1.1vw, 1.9svh), 170%); }
+  /* the two buttons float at the top, so each section leaves room for them */
+  :root { --top: 5.2rem; --end: clamp(1.2rem, 5svh, 4rem); }
+  html { scroll-padding-top: 0; }
+  h2 { font-size: clamp(2.2rem, min(5.5vw, 8.5svh), 5rem); }
+  main > section, footer { min-height: 100svh; scroll-snap-align: start; }
+  .cover { min-height: 100svh; }
+  .intro, .list, .strip, .book { padding-block: var(--top) var(--end); align-content: center; }
+  .intro { align-items: end; }
+  .list { gap: clamp(.8rem, 2.6svh, 2rem) 4rem; }
+  .list li { padding-block: clamp(.45rem, 1.7svh, 1.3rem); }
+  .what { font-size: clamp(1.5rem, min(3.2vw, 4.8svh), 2.9rem); }
+  .list-photo img { min-height: 0; }
+  .fine { font-size: 1rem; line-height: 1.45; }
+  .room { position: relative; }
+  .room img { position: absolute; inset: 0 auto 0 0; width: 58.333%; min-height: 0; }
+  .room > div { grid-column: 2; padding-block: var(--top) var(--end); }
+  .strip { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .strip-head { margin-bottom: clamp(1rem, 3svh, 2.4rem); }
+  .strip-row img { height: calc(100svh - var(--top) - var(--end) - clamp(2.2rem, 8.5svh, 5rem) - 5.5rem); }
+  .book { display: grid; }
+  .book form { margin-top: clamp(1rem, 4svh, 2.6rem); max-width: 72rem; }
+  .book form > p { font-size: clamp(1.9rem, min(4vw, 7svh), 4rem); line-height: 1.5; }
+  .tick { margin-block: clamp(1rem, 3.4svh, 2rem); }
+  footer { display: flex; flex-direction: column; justify-content: space-between; padding-top: var(--top); }
+  footer dl { margin: auto 0; font-size: 1.25rem; }
+}

@@ -137,3 +137,53 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 2re
 }
 @media (max-width: 420px) { .pair { grid-template-columns: 1fr; gap: 0; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ===== Computers: one section per screen. Text and photos grow on big monitors. ===== */
+@media (min-width: 1021px) and (min-height: 540px) {
+  html { font-size: clamp(100%, min(1.1vw, 1.9svh), 170%); }
+  /* the menu floats, so each section leaves room for it at the top */
+  :root { --head: 5.6rem; --end: clamp(1rem, 3.5svh, 2.5rem); }
+  html { scroll-padding-top: 0; }
+  section { width: min(70rem, 100% - 2.5rem); }
+  .head { height: 4rem; }
+  h2 { font-size: clamp(1.7rem, min(3.6vw, 5.4svh), 2.75rem); }
+  main > section { min-height: 100svh; scroll-snap-align: start; align-content: center; }
+  main > section:not(.status) { padding-block: var(--head) var(--end); }
+  .status { min-height: calc(100svh - 4.8rem - .8rem - var(--end)); margin: .8rem auto var(--end); padding-block: 1.5rem; scroll-margin-top: 20rem; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .status h1 { font-size: clamp(2.6rem, min(7vw, 12svh), 5.6rem); margin: clamp(.4rem, 1.6svh, .9rem) auto clamp(.7rem, 2.6svh, 1.6rem); }
+  .status-sub { margin-bottom: clamp(.9rem, 3svh, 1.8rem); }
+  .urgent { margin-top: clamp(1rem, 5svh, 4rem); }
+  .needs { display: grid; }
+  .needs > h2 { margin-bottom: clamp(.9rem, 3.5svh, 2.4rem); }
+  .needs-list button { min-height: clamp(3rem, 9svh, 4.6rem); }
+  .panel { min-height: clamp(19rem, 48svh, 27rem); padding-block: clamp(1.2rem, 3.5svh, 2.6rem); }
+  .photos { grid-template-rows: minmax(0, 1fr); height: 100svh; }
+  .photos img { height: 100%; min-height: 0; }
+  .when { align-items: center; }
+  .when table { margin-top: clamp(.6rem, 2svh, 1.4rem); }
+  .when th, .when td { padding-block: clamp(.4rem, 1.6svh, 1rem); }
+  .ask { padding-block: clamp(1rem, 3svh, 2.2rem); }
+  .ask p { margin: .4rem 0 .5rem; line-height: 1.4; }
+  .ask label { margin: clamp(.4rem, 1.4svh, 1rem) 0 .2rem; }
+  .ask input, .ask select { height: clamp(2.6rem, 7svh, 3.4rem); }
+  .ask .btn { margin-top: clamp(.7rem, 2.2svh, 1.5rem); min-height: 3rem; }
+  .doctors { grid-template-rows: minmax(0, 1fr); height: 100svh; }
+  .doctors img { height: 100%; min-height: 0; }
+  .doctors ul { margin-top: clamp(.7rem, 2.4svh, 1.6rem); }
+  .doctors li { padding-block: clamp(.6rem, 2.2svh, 1.6rem); }
+  main > .visit { min-height: calc(100svh - 4.5rem); display: grid; justify-items: center; }
+  .visit .address { margin-block: clamp(.5rem, 2svh, 1.2rem) clamp(.8rem, 2.6svh, 1.8rem); }
+  .visit dl { margin-top: clamp(1rem, 5svh, 3.4rem); width: min(45rem, 100%); max-width: none; }
+  footer { height: 4.5rem; padding-block: 0; align-items: center; }
+}
+@media (min-width: 1021px) and (min-height: 540px) and (max-height: 700px) {
+  :root { --head: 5.2rem; --end: .75rem; }
+  .ask { padding-block: .8rem; }
+  .ask label { margin: .25rem 0 .1rem; }
+  .ask input, .ask select { height: 2.4rem; }
+  .ask .btn { margin-top: .7rem; min-height: 2.75rem; }
+  .visit .address { max-width: none; }
+  .visit dl div { padding-block: .45rem; }
+  main > .visit { min-height: calc(100svh - 3.5rem); }
+  footer { height: 3.5rem; }
+}
