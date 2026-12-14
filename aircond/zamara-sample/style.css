@@ -198,3 +198,52 @@ footer dd a { display: inline-block; padding: .15rem 0; }
   .why, .clients { padding: 4rem 0; } .why ul, .certs ul, .story { grid-template-columns: 1fr; }
   .certs, .story { padding-block: 4rem; }
 }
+
+/* ===== Computers: every section fits between the header and the bottom of the window ===== */
+@media (min-width: 821px) {
+  :root { --head: 76px; --pad: clamp(1.75rem, 8svh, 6rem); --room: calc(100svh - var(--head) - 2 * var(--pad)); }
+  html { scroll-padding-top: var(--head); }
+  h2 { font-size: clamp(1.8rem, min(3.6vw, 6svh), 3rem); }
+  .services, .signs-grid, .about, .team, .why, .certs, .clients, .story { padding-block: var(--pad); }
+
+  .hero { min-height: min(660px, 100svh - 260px); }
+  .hero-text { padding: 2rem 0 calc(4.5rem + clamp(1.25rem, 5svh, 3rem)); }
+  .hero h1 { font-size: clamp(2.4rem, min(5vw, 8.2svh), 4.5rem); }
+  .hero p { margin: clamp(.7rem, 2svh, 1.2rem) 0 clamp(.9rem, 2.6svh, 1.6rem); }
+
+  .signs-grid { gap: clamp(1.2rem, 4svh, 3rem) 4rem; grid-template-rows: auto 1fr; }
+  .signs img { max-height: calc(var(--room) - 8.5rem); }
+  .signs dl div { padding: clamp(.9rem, 2.6svh, 1.7rem) 0; }
+  .about img { height: 100%; max-height: var(--room); object-fit: cover; }
+  .team ul, .why ul, .certs ul, .clients ul { margin-top: clamp(1.2rem, 4svh, 2.4rem); }
+  .certs li { padding: clamp(.65rem, 1.8svh, 1rem) 0; }
+  .clients ul { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .clients li { aspect-ratio: auto; height: min(9.6vw, 124px, (var(--room) - 8rem) / 3); }
+
+  footer img { position: absolute; inset: 0; min-height: 0; }
+  footer { position: relative; }
+  footer img { width: 50%; }
+  .foot-text { grid-column: 2; padding-block: var(--pad); }
+  .foot-phone { font-size: clamp(2rem, min(4.2vw, 7svh), 3.4rem); margin: clamp(.3rem, 1.4svh, .8rem) 0 clamp(.7rem, 2.4svh, 1.4rem); }
+  footer dl { margin-top: clamp(1.1rem, 4.5svh, 2.6rem); }
+  footer dl div { padding: clamp(.4rem, 1.2svh, .7rem) 0; }
+}
+@media (min-width: 960px) {
+  .quote-form { grid-template-columns: 1.2fr 1fr auto auto; }
+  .quote-form .btn { grid-column: auto; }
+}
+/* short laptop screens */
+@media (min-width: 821px) and (max-height: 800px) {
+  .services { grid-template-columns: 1fr; gap: clamp(1rem, 3.4svh, 2rem); }
+  .services-head { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: end; }
+  .services-head p { max-width: none; margin: 0; }
+  .services dl { grid-template-columns: repeat(3, 1fr); gap: 0 2.5rem; }
+  .services dl div { padding: 1rem 0 1.1rem; }
+  .services dt { font-size: 1.2rem; }
+  .brands { grid-column: 1; padding-top: 1rem; }
+}
+@media (min-width: 821px) and (max-height: 700px) {
+  .hero .btn { display: none; }          /* the booking form is already in view right below */
+  .hero p { margin-bottom: 0; }
+  .quote-form { padding-block: 1.2rem 1.4rem; gap: .7rem 1.2rem; }
+}
