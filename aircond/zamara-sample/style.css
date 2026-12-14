@@ -247,3 +247,33 @@ footer dd a { display: inline-block; padding: .15rem 0; }
   .hero p { margin-bottom: 0; }
   .quote-form { padding-block: 1.2rem 1.4rem; gap: .7rem 1.2rem; }
 }
+
+/* ===== Computers: one section per screen. Text and photos grow on big monitors. ===== */
+@media (min-width: 821px) {
+  html { font-size: clamp(100%, min(1.1vw, 1.9svh), 170%); scroll-snap-type: y proximity; }
+  :root { --head: 4.75rem; --full: calc(100svh - var(--head)); }
+  .wrap, .hero-text, .quote { width: min(77.5rem, 100% - 2.5rem); }
+  .top { height: var(--head); padding: 0 max(1.25rem, (100% - 77.5rem) / 2); }
+  .brand img { width: 10.5rem; }
+  .btn, select, input, .stepper button { min-height: 3.25rem; height: 3.25rem; }
+  .stepper { grid-template-columns: 3rem 3.5rem 3rem; }
+  .pair a { min-height: 3rem; }
+
+  .sample { height: 2.25rem; padding-block: 0; line-height: 2.25rem; white-space: nowrap; overflow: hidden; }
+  .first { min-height: calc(var(--full) - 2.25rem); display: flex; flex-direction: column; }
+  .hero { flex: 1; min-height: 0; }
+  .quote { margin-bottom: clamp(1.25rem, 4svh, 3rem); }
+
+  main > section, footer { min-height: var(--full); scroll-snap-align: start; }
+  .sample { scroll-snap-align: start; }
+  .services, .about, .story { align-content: center; }
+  .signs, .why, .team, .clients, .certs { display: grid; align-content: center; }
+  .signs-grid { width: min(77.5rem, 100% - 2.5rem); }
+  .clients li { height: min(9.6vw, 7.75rem, (var(--room) - 8rem) / 3); }
+  .why h3 { font-size: 1.6rem; } .why li p { font-size: 1.15rem; }
+  .story p { font-size: 1.25rem; }
+  .foot-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .foot-text dl { width: 100%; }
+}
+/* whole pixels only, so no thin line shows between the header and a section */
+@supports (height: round(1rem, 1px)) { @media (min-width: 821px) { :root { --head: round(4.75rem, 1px); } .sample { height: 36px; line-height: 36px; } .first { min-height: calc(var(--full) - 36px); } } }
