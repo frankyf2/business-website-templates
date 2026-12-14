@@ -41,6 +41,8 @@ Forms only open WhatsApp or email with the message written. Nothing is saved on 
 All photos are from Pexels, under the [Pexels License](https://www.pexels.com/license/): free for commercial use, no credit needed.
 They must not suggest that the people shown endorse a business, so use the client's own photos when you can.
 
+`aircond/zamara-sample/` is a design sample for one business. It uses the same Pexels photos as `aircond/`. The logo belongs to that business and is not free to use or copy.
+
 | File | Photographer | Source |
 |---|---|---|
 | `aircond/images/hero.webp` | Nevtuğ Yalçın | https://www.pexels.com/photo/39318564/ |
