@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Firm Name | Accounting, tax and company secretary</title>
+<meta name="placeholder-name" content="Your Firm Name">
+<meta name="description" content="Accounting, tax and company secretary work for small businesses in Malaysia. See the fees and this year's filing dates.">
+<meta name="theme-color" content="#17191c">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast">
+  <a class="firm" href="#main" data-fill="name">Your Firm Name</a>
+  <p class="mast-info"><a href="#contact" data-tel data-fill="phone">03-XXXX XXXX</a> <a href="#contact" data-mail data-fill="email">office@example.com</a></p>
+</header>
+<nav class="index" aria-label="Main">
+  <a href="#dates">Filing dates</a>
+  <a href="#services">Fees</a>
+  <a href="#firm">The firm</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+  <section class="lead">
+    <h1>Accounts, tax and company filings for small businesses, <mark>done before the date.</mark></h1>
+    <div class="next">
+      <p class="next-label">Next filing date</p>
+      <p class="next-date" id="next-date">30 June</p>
+      <p id="next-what">Form B: personal tax with business income.</p>
+      <a class="btn" id="next-ask" href="#contact" data-wa="Hi {name}, I need help with a filing.">Ask us to file it</a>
+    </div>
+  </section>
+
+  <section class="row" id="dates">
+    <div class="row-head">
+      <h2>Your filing year</h2>
+      <p>Choose what fits you to see only your dates.</p>
+      <div class="who" role="group" aria-label="Show dates for">
+        <button type="button" data-who="all" aria-pressed="true">Everyone</button>
+        <button type="button" data-who="sole" aria-pressed="false">Sole owner or partner</button>
+        <button type="button" data-who="sdn" aria-pressed="false">Sdn Bhd</button>
+        <button type="button" data-who="employer" aria-pressed="false">I have staff</button>
+        <button type="button" data-who="salary" aria-pressed="false">Salary only</button>
+      </div>
+    </div>
+    <div class="row-body">
+      <!-- CHECK AND UPDATE THESE DATES EVERY YEAR with LHDN (hasil.gov.my) and SSM (ssm.com.my).
+           data-date is month-day. The "next filing date" box above reads this list. -->
+      <ol class="year" id="year">
+        <li class="month empty"><h3>January</h3></li>
+        <li class="month"><h3>February</h3><ul>
+          <li data-who="employer" data-date="02-28"><b>28 Feb</b> <span class="form">Form EA</span><span class="about">Give each employee their yearly pay statement.</span></li>
+        </ul></li>
+        <li class="month"><h3>March</h3><ul>
+          <li data-who="employer" data-date="03-31"><b>31 Mar</b> <span class="form">Form E</span><span class="about">Employer's yearly return to LHDN.</span></li>
+        </ul></li>
+        <li class="month"><h3>April</h3><ul>
+          <li data-who="salary" data-date="04-30"><b>30 Apr</b> <span class="form">Form BE</span><span class="about">Personal tax, salary only.</span></li>
+        </ul></li>
+        <li class="month empty"><h3>May</h3></li>
+        <li class="month"><h3>June</h3><ul>
+          <li data-who="sole" data-date="06-30"><b>30 Jun</b> <span class="form">Form B</span><span class="about">Personal tax with business income.</span></li>
+          <li data-who="sole" data-date="06-30"><b>30 Jun</b> <span class="form">Form P</span><span class="about">Partnership return.</span></li>
+          <li data-who="sdn" data-date="06-30"><b>30 Jun</b> <span class="form">Accounts</span><span class="about">Audited accounts sent to members, for a 31 December year end.</span></li>
+        </ul></li>
+        <li class="month"><h3>July</h3><ul>
+          <li data-who="sdn" data-date="07-31"><b>31 Jul</b> <span class="form">Form C</span><span class="about">Company tax return, for a 31 December year end.</span></li>
+        </ul></li>
+        <li class="month empty"><h3>August</h3></li>
+        <li class="month empty"><h3>September</h3></li>
+        <li class="month empty"><h3>October</h3></li>
+        <li class="month empty"><h3>November</h3></li>
+        <li class="month"><h3>December</h3><ul>
+          <li data-who="sdn" data-date="12-01"><b>1 Dec</b> <span class="form">CP204</span><span class="about">Estimate of next year's company tax, for a January start.</span></li>
+        </ul></li>
+      </ol>
+      <p class="fine">LHDN often gives extra days for e-Filing, and SSM annual returns follow your company's own anniversary. Check the dates with LHDN and SSM each year.</p>
+    </div>
+  </section>
+
+  <section class="row" id="services">
+    <div class="row-head">
+      <h2>Services and fees</h2>
+      <p>One fixed fee for each job, agreed in writing before we start. These are sample fees.</p>
+    </div>
+    <!-- CHANGE SERVICES AND FEES HERE -->
+    <div class="row-body fees">
+      <details open>
+        <summary><span class="s-name">Monthly bookkeeping</span><span class="s-fee">RM 250 a month</span></summary>
+        <div><p>We collect your receipts and bank statements, record them, and send you a one-page summary by the 10th.</p><ul><li>Sales, expenses and bank records</li><li>Profit and loss each month</li><li>Questions answered on WhatsApp</li></ul></div>
+      </details>
+      <details>
+        <summary><span class="s-name">Company secretary</span><span class="s-fee">RM 80 a month</span></summary>
+        <div><p>We keep your company records in order and lodge them with SSM on time.</p><ul><li>Annual return</li><li>Change of directors, address or shares</li><li>Company resolutions</li></ul></div>
+      </details>
+      <details>
+        <summary><span class="s-name">Tax filing</span><span class="s-fee">from RM 300</span></summary>
+        <div><p>Personal, partnership and company returns, prepared and filed for you.</p><ul><li>Forms B, BE, P and C</li><li>Tax estimates (CP204 and CP500)</li><li>Replies to LHDN letters</li></ul></div>
+      </details>
+      <details>
+        <summary><span class="s-name">Payroll</span><span class="s-fee">RM 15 a person</span></summary>
+        <div><p>Payslips, EPF, SOCSO, EIS and PCB worked out and ready to pay by the 15th.</p><ul><li>Monthly payslips</li><li>Contribution files</li><li>Forms EA and E</li></ul></div>
+      </details>
+      <details>
+        <summary><span class="s-name">Start a Sdn Bhd</span><span class="s-fee">RM 1,500 once</span></summary>
+        <div><p>From name search to certificate, with a bank account checklist at the end.</p><ul><li>Name search and registration</li><li>First resolutions</li><li>Documents for opening a bank account</li></ul></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="firm-photo" id="firm">
+    <img src="images/building.webp" width="1200" height="1799" alt="Office towers behind a line of tall trees in Kuala Lumpur" loading="lazy">
+    <div>
+      <h2>One person knows your file</h2>
+      <p>You get the name and direct number of the accountant who does your work. They answer your questions, and they check your filing before it goes out.</p>
+      <p>We work in Malay, English and Mandarin. You can send everything by phone and never need to visit.</p>
+      <dl>
+        <div><dt>Partner</dt><dd>Full Name One</dd></div>
+        <div><dt>Company secretary</dt><dd>Full Name Two</dd></div>
+        <div><dt>Firm registration</dt><dd>AF 0000</dd></div>
+      </dl>
+      <img class="inset" src="images/paperwork.webp" width="1400" height="934" alt="Hands checking figures in a file with a calculator" loading="lazy">
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2>Tell us what is due</h2>
+      <p>Your first call is free. We will tell you what you need, what it costs and how long it takes.</p>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="#contact" data-tel data-fill="phone">03-XXXX XXXX</a></dd></div>
+        <div><dt>Email</dt><dd><a href="#contact" data-mail data-fill="email">office@example.com</a></dd></div>
+        <div><dt>Office</dt><dd><a href="#contact" data-map data-fill="address">Unit 00-00, Jalan Contoh, 00000 Bandar Contoh</a></dd></div>
+        <div><dt>Hours</dt><dd data-fill="hours">Monday to Friday, 9:00 am to 6:00 pm</dd></div>
+      </dl>
+    </div>
+    <form id="ask">
+      <label for="c-name">Your name</label>
+      <input id="c-name" autocomplete="name" required>
+      <label for="c-type">Type of business</label>
+      <select id="c-type"><option>Sole owner</option><option>Partnership</option><option>Sdn Bhd</option><option>Not registered yet</option></select>
+      <label for="c-need">What do you need?</label>
+      <textarea id="c-need" rows="4" required></textarea>
+      <div class="send"><button class="btn" type="submit" value="wa">Send on WhatsApp</button><button class="btn btn-line" type="submit" value="mail">Send by email</button></div>
+    </form>
+  </section>
+</main>
+<footer><span data-fill="name">Your Firm Name</span> <a href="#main">Back to top</a></footer>
+
+<script src="details.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

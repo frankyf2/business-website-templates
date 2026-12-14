@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon Nama Anda | Potong, warna dan rawatan rambut</title>
+<meta name="placeholder-name" content="Salon Nama Anda">
+<meta name="description" content="Salon rambut wanita dengan bilik tertutup untuk pelanggan bertudung. Lihat harga dan tempah kerusi melalui WhatsApp.">
+<meta name="theme-color" content="#3b0a1c">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#utama">Terus ke kandungan</a>
+
+<header class="bar">
+  <button id="menu-open" type="button" aria-haspopup="dialog">Menu</button>
+  <a href="#tempah">Tempah</a>
+</header>
+
+<dialog id="menu" aria-label="Menu">
+  <button id="menu-close" type="button">Tutup</button>
+  <nav>
+    <a href="#harga">Harga</a>
+    <a href="#bilik">Bilik tertutup</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#tempah">Tempah</a>
+  </nav>
+</dialog>
+
+<main id="utama">
+  <section class="cover">
+    <img src="images/hero.webp" width="2000" height="1334" alt="Pelanggan berehat sambil rambutnya dicuci di sinki salon" fetchpriority="high">
+    <h1 data-fill="name">Salon Nama Anda</h1>
+  </section>
+
+  <section class="intro">
+    <p class="say">Kami dengar dulu. <em>Baru gunting.</em></p>
+    <p class="say-sub">Setiap temujanji bermula dengan sepuluh minit berbual tentang rambut anda: apa yang anda suka, apa yang susah dijaga, dan berapa lama anda ada setiap pagi.</p>
+  </section>
+
+  <section class="list" id="harga">
+    <h2>Harga</h2>
+    <!-- TUKAR PERKHIDMATAN DAN HARGA DI SINI. The booking form reads its choices from this list. -->
+    <ul id="price-list">
+      <li data-photo="images/cuci-rambut.webp"><span class="what">Cuci &amp; blow</span><span class="time">45 minit</span><span class="cost">RM 35</span></li>
+      <li data-photo="images/rawatan.webp"><span class="what">Potong</span><span class="time">1 jam</span><span class="cost">RM 60</span></li>
+      <li data-photo="images/warna.webp"><span class="what">Warna penuh</span><span class="time">2 jam</span><span class="cost">dari RM 180</span></li>
+      <li data-photo="images/warna.webp"><span class="what">Highlight</span><span class="time">3 jam</span><span class="cost">dari RM 250</span></li>
+      <li data-photo="images/rawatan.webp"><span class="what">Rawatan keratin</span><span class="time">3 jam</span><span class="cost">dari RM 320</span></li>
+      <li data-photo="images/cuci-rambut.webp"><span class="what">Rawatan kulit kepala</span><span class="time">1 jam</span><span class="cost">RM 90</span></li>
+    </ul>
+    <div class="list-photo"><img id="list-photo" src="images/cuci-rambut.webp" width="1400" height="934" alt="Tangan penata rambut mengurut kulit kepala pelanggan di sinki" loading="lazy"></div>
+    <p class="fine">Harga contoh. Rambut melebihi paras bahu mungkin dikenakan tambahan, dan kami beritahu sebelum mula.</p>
+  </section>
+
+  <section class="room" id="bilik">
+    <img src="images/ruang.webp" width="1800" height="1202" alt="Ruang cuci rambut dengan kerusi hitam dan tingkap besar" loading="lazy">
+    <div>
+      <h2>Bilik tertutup untuk yang bertudung</h2>
+      <p>Ada kerusi, sinki dan cermin sendiri di dalam bilik berpintu. Hanya penata rambut wanita yang masuk. Tiada bayaran tambahan, cuma beritahu semasa menempah.</p>
+      <a class="link" href="#tempah" id="book-room">Tempah bilik tertutup</a>
+    </div>
+  </section>
+
+  <section class="strip" id="galeri" aria-labelledby="galeri-h">
+    <div class="strip-head">
+      <h2 id="galeri-h">Dari dalam salon</h2>
+      <div class="strip-move"><button type="button" data-move="-1" aria-label="Gambar sebelum">&larr;</button><button type="button" data-move="1" aria-label="Gambar seterusnya">&rarr;</button></div>
+    </div>
+    <!-- TUKAR GAMBAR DI SINI -->
+    <div class="strip-row" id="strip" tabindex="0" role="group" aria-label="Galeri gambar, boleh ditatal">
+      <img src="images/kerusi.webp" width="1200" height="1698" alt="Kerusi salon hitam di hadapan cermin bulat berlampu">
+      <img src="images/warna.webp" width="1400" height="934" alt="Warna disapu pada rambut panjang menggunakan berus">
+      <img src="images/rawatan.webp" width="1400" height="934" alt="Rawatan disapu pada helaian rambut basah">
+      <img src="images/cuci-rambut.webp" width="1400" height="934" alt="Urutan kulit kepala semasa mencuci rambut">
+    </div>
+  </section>
+
+  <section class="book" id="tempah">
+    <h2>Tempah kerusi</h2>
+    <form id="book">
+      <p>Saya mahu
+        <label class="sr" for="b-what">Perkhidmatan</label><select id="b-what"></select>
+        pada
+        <label class="sr" for="b-day">Tarikh</label><input id="b-day" type="date" required>
+        waktu
+        <label class="sr" for="b-time">Masa</label><select id="b-time"><option>pagi</option><option>tengah hari</option><option>petang</option><option>malam</option></select>.
+      </p>
+      <label class="tick"><input type="checkbox" id="b-room"> Saya perlukan bilik tertutup</label>
+      <button type="submit">Hantar di WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <dl>
+    <div><dt>Buka</dt><dd data-fill="hours">Selasa hingga Ahad, 10:00 pagi hingga 8:00 malam</dd></div>
+    <div><dt>Alamat</dt><dd><a href="#tempah" data-map data-fill="address">No. 00, Tingkat 1, Jalan Contoh, 00000 Bandar Contoh</a></dd></div>
+    <div><dt>Hubungi</dt><dd><a href="#tempah" data-tel data-fill="phone">01X-XXX XXXX</a><br><a href="#tempah" data-mail data-fill="email">nama@contoh.com</a></dd></div>
+  </dl>
+  <p class="sign" data-fill="name">Salon Nama Anda</p>
+</footer>
+
+<script src="details.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

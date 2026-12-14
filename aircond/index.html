@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aircond Nama Anda | Servis, cuci dan pasang aircond</title>
+<meta name="placeholder-name" content="Aircond Nama Anda">
+<meta name="description" content="Servis, cuci kimia, tambah gas dan pasang aircond di rumah dan kedai. Kira harga sendiri dan tempah melalui WhatsApp.">
+<meta name="theme-color" content="#0b3550">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#utama">Terus ke kandungan</a>
+
+<header class="top">
+  <a class="brand" href="#utama" data-fill="name">Aircond Nama Anda</a>
+  <nav aria-label="Menu utama">
+    <a href="#harga">Harga</a>
+    <a href="#kerja">Cara kerja</a>
+    <a href="#kawasan">Kawasan</a>
+    <a href="#soalan">Soalan lazim</a>
+  </nav>
+  <a class="top-call" href="#hubungi" data-tel><span class="top-call-label">Telefon</span> <span data-fill="phone">01X-XXX XXXX</span></a>
+</header>
+
+<main id="utama">
+
+  <section class="hero">
+    <img class="hero-photo" src="images/hero.webp" width="2200" height="1468" alt="Unit luar aircond dipasang pada dinding putih di bawah langit biru" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Aircond tak sejuk? Kami datang.</h1>
+      <p>Servis, cuci kimia, tambah gas dan pemasangan baru untuk rumah dan kedai.</p>
+      <a class="btn" href="#kira">Kira harga servis</a>
+    </div>
+  </section>
+
+  <section class="quote" id="kira" aria-labelledby="kira-tajuk">
+    <form class="quote-form" id="quote">
+      <h2 id="kira-tajuk">Kira harga anda</h2>
+      <div class="field">
+        <label for="q-kerja">Jenis kerja</label>
+        <select id="q-kerja"></select>
+      </div>
+      <div class="field">
+        <label for="q-hp">Saiz aircond</label>
+        <select id="q-hp"></select>
+      </div>
+      <div class="field field-unit">
+        <label for="q-unit">Bilangan unit</label>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Kurangkan unit">&minus;</button>
+          <input id="q-unit" type="number" inputmode="numeric" min="1" max="20" value="2">
+          <button type="button" data-step="1" aria-label="Tambah unit">+</button>
+        </div>
+      </div>
+      <p class="quote-total" aria-live="polite"><span>Anggaran</span> <output id="q-total">RM 200</output></p>
+      <a class="btn btn-light" id="q-send" href="#hubungi">Tempah di WhatsApp</a>
+    </form>
+  </section>
+
+  <section class="prices wrap" id="harga">
+    <div class="prices-head">
+      <h2>Harga tetap setiap unit</h2>
+      <p>Kami beritahu harga sebelum mula kerja. Alat ganti dikira berasingan, dan hanya selepas anda setuju.</p>
+    </div>
+    <!-- TUKAR HARGA DI SINI. The price calculator above reads its numbers from this table. -->
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Jadual harga">
+    <table id="price-table">
+      <thead>
+        <tr><th scope="col">Jenis kerja</th><th scope="col">1.0 HP</th><th scope="col">1.5 HP</th><th scope="col">2.0 HP</th><th scope="col">2.5 HP</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Servis biasa</th><td>RM 100</td><td>RM 100</td><td>RM 120</td><td>RM 140</td></tr>
+        <tr><th scope="row">Cuci kimia</th><td>RM 150</td><td>RM 160</td><td>RM 190</td><td>RM 220</td></tr>
+        <tr><th scope="row">Cuci overhaul</th><td>RM 220</td><td>RM 230</td><td>RM 270</td><td>RM 300</td></tr>
+        <tr><th scope="row">Tambah gas</th><td>RM 80</td><td>RM 100</td><td>RM 120</td><td>RM 140</td></tr>
+        <tr><th scope="row">Pasang unit baru</th><td>RM 280</td><td>RM 300</td><td>RM 350</td><td>RM 400</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="small">Semua harga di sini adalah harga contoh.</p>
+  </section>
+
+  <section class="signs">
+    <div class="wrap signs-grid">
+      <h2>Aircond anda ada tanda ini?</h2>
+      <dl>
+        <div><dt>Angin ada, tapi tak sejuk</dt><dd>Biasanya gas kurang atau coil kotor. Mulakan dengan <b>servis biasa</b>.</dd></div>
+        <div><dt>Air menitis dari unit dalam</dt><dd>Saluran air tersumbat. Perlukan <b>cuci kimia</b>.</dd></div>
+        <div><dt>Berbau bila baru dibuka</dt><dd>Kulat dalam blower. Perlukan <b>cuci overhaul</b>.</dd></div>
+        <div><dt>Bil elektrik naik</dt><dd>Compressor bekerja terlalu lama. Kami <b>periksa dahulu</b> sebelum cadangkan apa-apa.</dd></div>
+      </dl>
+      <img src="images/unit-dalam.webp" width="1200" height="800" alt="Unit dalam aircond pada dinding putih" loading="lazy">
+    </div>
+  </section>
+
+  <section class="work wrap" id="kerja">
+    <img class="work-main" src="images/juruteknik.webp" width="1400" height="996" alt="Juruteknik memeriksa tekanan gas pada unit luar" loading="lazy">
+    <div class="work-text">
+      <h2>Apa yang berlaku bila kami sampai</h2>
+      <ol>
+        <li><b>Periksa.</b> Kami uji suhu, gas dan bunyi unit di depan anda.</li>
+        <li><b>Beritahu harga.</b> Tiada kerja bermula sebelum anda setuju.</li>
+        <li><b>Cuci dan baiki.</b> Lantai dan perabot ditutup dengan kain kalis air.</li>
+        <li><b>Uji semula.</b> Anda rasa sendiri angin sejuk sebelum kami balik.</li>
+      </ol>
+    </div>
+    <img class="work-detail" src="images/periksa.webp" width="1200" height="1800" alt="Tangan juruteknik menguji unit dengan alat pengesan" loading="lazy">
+  </section>
+
+  <section class="areas" id="kawasan">
+    <div class="wrap">
+      <h2>Kawasan yang kami pergi</h2>
+      <!-- TUKAR KAWASAN DI SINI -->
+      <ul>
+        <li>Shah Alam</li><li>Klang</li><li>Subang Jaya</li><li>Puchong</li><li>Petaling Jaya</li><li>Bandar Sunway</li><li>Kota Kemuning</li>
+      </ul>
+      <p>Tempat anda tiada dalam senarai? <a href="#hubungi" data-wa="Hai {name}, adakah anda servis di kawasan saya?">Tanya kami di WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <section class="faq wrap" id="soalan">
+    <h2>Soalan lazim</h2>
+    <div class="faq-list">
+      <details open><summary>Berapa kerap aircond perlu diservis?</summary><p>Untuk rumah, setiap enam hingga dua belas bulan. Untuk kedai atau pejabat yang buka setiap hari, setiap tiga hingga empat bulan.</p></details>
+      <details><summary>Berapa lama masa untuk satu unit?</summary><p>Servis biasa lebih kurang 45 minit. Cuci kimia lebih kurang satu setengah jam.</p></details>
+      <details><summary>Perlukah saya sediakan apa-apa?</summary><p>Hanya alihkan barang di bawah unit dalam, dan pastikan ada punca elektrik dan air.</p></details>
+      <details><summary>Bagaimana cara bayar?</summary><p>Tunai, DuitNow QR atau pindahan bank selepas kerja siap.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer id="hubungi">
+  <img src="images/ruang-tamu.webp" width="1400" height="934" alt="Ruang tamu dengan aircond di dinding" loading="lazy">
+  <div class="foot-text">
+    <h2>Tempah servis</h2>
+    <p class="foot-phone"><a href="#hubungi" data-tel data-fill="phone">01X-XXX XXXX</a></p>
+    <a class="btn" href="#hubungi" data-wa="Hai {name}, saya mahu tempah servis aircond.">Hantar WhatsApp</a>
+    <dl>
+      <div><dt>Waktu</dt><dd data-fill="hours">Setiap hari, 9:00 pagi hingga 6:00 petang</dd></div>
+      <div><dt>Alamat</dt><dd><a href="#hubungi" data-map data-fill="address">No. 00, Jalan Contoh, Taman Contoh, 00000 Bandar Contoh</a></dd></div>
+      <div><dt>E-mel</dt><dd><a href="#hubungi" data-mail data-fill="email">nama@contoh.com</a></dd></div>
+    </dl>
+  </div>
+</footer>
+
+<div class="dock">
+  <a href="#hubungi" data-tel>Telefon</a>
+  <a class="dock-wa" href="#hubungi" data-wa="Hai {name}, saya mahu tempah servis aircond.">WhatsApp</a>
+</div>
+
+<script src="details.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

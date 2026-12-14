@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopitiam Nama Anda | Menu kopi, roti, nasi dan mi</title>
+<meta name="placeholder-name" content="Kopitiam Nama Anda">
+<meta name="description" content="Menu penuh dengan harga. Pilih makanan, jumlah dikira terus, dan hantar pesanan melalui WhatsApp.">
+<meta name="theme-color" content="#cfe6d8">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Terus ke menu</a>
+
+<div class="page">
+  <header class="side">
+    <a class="sign" href="#atas" data-fill="name">Kopitiam Nama Anda</a>
+    <nav aria-label="Menu makanan">
+      <a href="#kopi">Kopi &amp; teh</a>
+      <a href="#roti">Roti &amp; telur</a>
+      <a href="#nasi">Nasi</a>
+      <a href="#mi">Mi &amp; bihun</a>
+      <a href="#datang">Datang sini</a>
+    </nav>
+    <p class="side-info"><b>Buka setiap hari</b><span data-fill="hours">7:00 pagi hingga 6:00 petang</span></p>
+  </header>
+
+  <main id="atas">
+    <section class="open">
+      <h1>Kopi pekat, roti garing, duduk lama&#8209;lama.</h1>
+      <p>Pilih dari menu. Tekan <b>+</b> dan hantar pesanan terus ke WhatsApp kami, atau datang sahaja.</p>
+    </section>
+    <div class="tiles" aria-hidden="true"></div>
+
+    <!-- TUKAR MENU DAN HARGA DI BAWAH. Each dish is one <li>. Copy a whole <li> to add a dish. -->
+    <div id="menu">
+    <section class="menu tall" id="kopi">
+      <div class="menu-photo"><img src="images/kopi-roti-bakar.webp" width="1500" height="2250" alt="Secawan kopi O dalam cawan kopitiam bercorak hijau, dengan roti bakar"></div>
+      <div class="menu-list">
+      <h2>Kopi &amp; teh</h2>
+      <p class="when">Panas atau ais</p>
+      <ul>
+        <li>
+          <div><h3>Kopi O</h3><p>Black coffee, sugar</p></div>
+          <span class="price">2.20</span>
+          <button type="button" aria-label="Tambah Kopi O">+</button>
+        </li>
+        <li>
+          <div><h3>Kopi susu</h3><p>Coffee with condensed milk</p></div>
+          <span class="price">2.60</span>
+          <button type="button" aria-label="Tambah Kopi susu">+</button>
+        </li>
+        <li>
+          <div><h3>Teh tarik</h3><p>Pulled milk tea</p></div>
+          <span class="price">2.80</span>
+          <button type="button" aria-label="Tambah Teh tarik">+</button>
+        </li>
+        <li>
+          <div><h3>Teh O ais limau</h3><p>Iced lime tea</p></div>
+          <span class="price">3.20</span>
+          <button type="button" aria-label="Tambah Teh O ais limau">+</button>
+        </li>
+        <li>
+          <div><h3>Cham</h3><p>Coffee and tea, mixed</p></div>
+          <span class="price">3.00</span>
+          <button type="button" aria-label="Tambah Cham">+</button>
+        </li>
+        <li>
+          <div><h3>Milo ais</h3><p>Iced Milo</p></div>
+          <span class="price">3.80</span>
+          <button type="button" aria-label="Tambah Milo ais">+</button>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="menu wide" id="roti">
+      <div class="menu-photo"><img src="images/roti-canai.webp" width="1400" height="934" alt="Roti telur sedang dimasak di atas kuali leper" loading="lazy"></div>
+      <div class="menu-list">
+      <h2>Roti &amp; telur</h2>
+      <p class="when">Sampai 11 pagi</p>
+      <ul>
+        <li>
+          <div><h3>Roti bakar kaya</h3><p>Charcoal toast, kaya, cold butter</p></div>
+          <span class="price">3.50</span>
+          <button type="button" aria-label="Tambah Roti bakar kaya">+</button>
+        </li>
+        <li>
+          <div><h3>Telur separuh masak</h3><p>Two soft-boiled eggs</p></div>
+          <span class="price">3.60</span>
+          <button type="button" aria-label="Tambah Telur separuh masak">+</button>
+        </li>
+        <li>
+          <div><h3>Roti canai</h3><p>With dhal and curry</p></div>
+          <span class="price">1.80</span>
+          <button type="button" aria-label="Tambah Roti canai">+</button>
+        </li>
+        <li>
+          <div><h3>Roti telur</h3><p>Roti canai with egg</p></div>
+          <span class="price">3.00</span>
+          <button type="button" aria-label="Tambah Roti telur">+</button>
+        </li>
+        <li>
+          <div><h3>Roti pisang</h3><p>Roti canai with banana</p></div>
+          <span class="price">4.00</span>
+          <button type="button" aria-label="Tambah Roti pisang">+</button>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="menu wide" id="nasi">
+      <div class="menu-photo"><img src="images/nasi-lemak.webp" width="1400" height="934" alt="Sepinggan nasi lemak dengan ayam goreng, telur rebus, timun, ikan bilis dan kacang" loading="lazy"></div>
+      <div class="menu-list">
+      <h2>Nasi</h2>
+      <p class="when">Dari jam 7 pagi</p>
+      <ul>
+        <li>
+          <div><h3>Nasi lemak biasa</h3><p>Sambal, egg, anchovies, peanuts</p></div>
+          <span class="price">4.50</span>
+          <button type="button" aria-label="Tambah Nasi lemak biasa">+</button>
+        </li>
+        <li>
+          <div><h3>Nasi lemak ayam goreng</h3><p>With fried chicken</p></div>
+          <span class="price">9.50</span>
+          <button type="button" aria-label="Tambah Nasi lemak ayam goreng">+</button>
+        </li>
+        <li>
+          <div><h3>Nasi goreng kampung</h3><p>Village fried rice, anchovies</p></div>
+          <span class="price">8.50</span>
+          <button type="button" aria-label="Tambah Nasi goreng kampung">+</button>
+        </li>
+        <li>
+          <div><h3>Nasi ayam</h3><p>Roast chicken rice</p></div>
+          <span class="price">8.90</span>
+          <button type="button" aria-label="Tambah Nasi ayam">+</button>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="menu tall" id="mi">
+      <div class="menu-photo"><img src="images/kari-mi.webp" width="1400" height="2102" alt="Semangkuk mi kari dengan taugeh dan telur rebus" loading="lazy"></div>
+      <div class="menu-list">
+      <h2>Mi &amp; bihun</h2>
+      <p class="when">Dari jam 11 pagi</p>
+      <ul>
+        <li>
+          <div><h3>Mi kari</h3><p>Curry noodles, tofu puff, egg</p></div>
+          <span class="price">9.00</span>
+          <button type="button" aria-label="Tambah Mi kari">+</button>
+        </li>
+        <li>
+          <div><h3>Laksa</h3><p>Sour fish broth, mint, pineapple</p></div>
+          <span class="price">8.50</span>
+          <button type="button" aria-label="Tambah Laksa">+</button>
+        </li>
+        <li>
+          <div><h3>Mi goreng mamak</h3><p>Fried noodles, squid, potato</p></div>
+          <span class="price">8.00</span>
+          <button type="button" aria-label="Tambah Mi goreng mamak">+</button>
+        </li>
+        <li>
+          <div><h3>Bihun sup</h3><p>Rice vermicelli, clear chicken soup</p></div>
+          <span class="price">7.50</span>
+          <button type="button" aria-label="Tambah Bihun sup">+</button>
+        </li>
+        <li>
+          <div><h3>Kuey teow goreng</h3><p>Fried flat noodles, prawn, egg</p></div>
+          <span class="price">9.50</span>
+          <button type="button" aria-label="Tambah Kuey teow goreng">+</button>
+        </li>
+      </ul>
+      </div>
+    </section>
+    </div>
+    <p class="sample">Semua nama hidangan dan harga adalah contoh.</p>
+
+    <section class="visit" id="datang">
+      <img src="images/mi.webp" width="1200" height="1601" alt="Dua pinggan mi di atas meja berjubin corak" loading="lazy">
+      <div>
+        <h2>Datang sini</h2>
+        <p class="visit-address"><a href="#datang" data-map data-fill="address">No. 00, Jalan Contoh, 00000 Bandar Contoh</a></p>
+        <p>Buka setiap hari, <span data-fill="hours">7:00 pagi hingga 6:00 petang</span>.</p>
+        <p>Telefon <a href="#datang" data-tel data-fill="phone">01X-XXX XXXX</a></p>
+        <p class="visit-note">Untuk tempahan lebih 10 orang, beritahu kami sehari awal.</p>
+        <a class="big" href="#datang" data-wa="Hai {name}, saya mahu tempah meja.">Tempah meja di WhatsApp</a>
+      </div>
+    </section>
+    <footer><span data-fill="name">Kopitiam Nama Anda</span> <a href="#atas">Kembali ke atas</a></footer>
+  </main>
+</div>
+
+<aside class="slip" id="slip" hidden aria-label="Pesanan anda">
+  <details>
+    <summary><span class="slip-count" id="slip-count"></span> <span class="slip-total" id="slip-total"></span></summary>
+    <ul id="slip-items"></ul>
+  </details>
+  <a class="slip-send" id="slip-send" href="#menu">Hantar pesanan</a>
+</aside>
+<p class="sr" id="say" aria-live="polite"></p>
+
+<script src="details.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
