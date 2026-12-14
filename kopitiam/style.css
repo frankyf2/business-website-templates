@@ -98,7 +98,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
   main { order: 3; }
   .side { position: static; height: auto; padding: 1.4rem 1.25rem 0; display: contents; }
   .sign { display: block; background: var(--green); padding: 1.1rem 1.25rem .2rem; font-size: 1.55rem; }
-  .side-info { order: 1; background: var(--green); padding: 0 1.25rem 1rem; }
+  .side-info { order: 1; background: var(--green); margin-top: -1px; padding: .35rem 1.25rem 1rem; }
   .side-info b { display: inline; } .side-info span { display: inline; margin-left: .4rem; }
   .side nav { order: 2; position: sticky; top: 0; z-index: 10; margin: 0; background: var(--green); display: flex; gap: 1.4rem; overflow-x: auto; padding: 0 1.25rem; border-top: 1px solid #ffffff2b; scrollbar-width: none; }
   .side nav a { white-space: nowrap; font-size: 1.05rem; padding: .9rem 0; border: 0; }
