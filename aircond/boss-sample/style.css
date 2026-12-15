@@ -1,8 +1,8 @@
 /* ===== TUKAR WARNA DI SINI / CHANGE COLOURS HERE ===== */
 :root {
   --deep:   #17191d;   /* charcoal: header, calculator, footer */
-  --sky:    #c8102e;   /* Boss red: lines */
-  --accent: #c8102e;   /* Boss red: main buttons */
+  --sky:    #a51c1f;   /* Boss red, from the logo: lines */
+  --accent: #a51c1f;   /* Boss red, from the logo: main buttons */
   --wall:   #f4f3f1;   /* pale wall grey: section background */
   --paper:  #ffffff;
   --ink:    #17191d;
@@ -203,7 +203,7 @@ footer dd { margin: 0; overflow-wrap: anywhere; }
 
 /* ===== Boss Aircond Solution ===== */
 .btn { color: #fff; }
-.btn:hover { background: #a50d25; }
+.btn:hover { background: #82151a; }
 :focus-visible { outline-color: var(--deep); box-shadow: 0 0 0 3px #fff; }
 .top :focus-visible, .quote-form :focus-visible, footer :focus-visible { outline-color: #fff; box-shadow: none; }
 .sample { margin: 0; background: var(--deep); color: #fff; border-bottom: 1px solid #ffffff2e; font-size: .9rem; line-height: 1.4; text-align: center; padding: .5rem 1.25rem; }
@@ -338,3 +338,47 @@ footer dd a { display: inline-block; padding: .15rem 0; }
 @media (max-width: 360px) { .top { gap: .6rem; } .top-call { padding: .45rem .6rem; font-size: .95rem; } .brand .mark { width: 1.8rem; height: 1.8rem; } }
 @media (min-width: 821px) and (max-width: 1020px) { .prices { grid-template-columns: 1fr; } .prices .table-scroll { grid-column: 1; grid-row: auto; } }
 @media (max-width: 380px) { .prices table { font-size: .74rem; } .prices tbody th { font-size: .78rem; } .prices th, .prices td { padding-inline: .1rem; } }
+
+/* their logo is dark red on clear, so the header is white */
+.top { background: #fff; color: var(--ink); border-bottom: 1px solid #e3e1dc; }
+.top nav a:hover { border-color: var(--accent); }
+.top-call { border-color: var(--ink); }
+.top-call:hover { background: var(--wall); }
+.top :focus-visible { outline-color: var(--accent); }
+.brand { display: block; }
+.brand img { width: 168px; }
+@media (max-width: 820px) { .brand img { width: 132px; } }
+@media (max-width: 360px) { .brand img { width: 112px; } }
+@media (min-width: 1021px) and (min-height: 540px) { .brand img { width: 10.5rem; } }
+.dock .dock-wa { color: #fff; }
+.brand img { width: 190px; }
+@media (max-width: 820px) { .brand img { width: 150px; } }
+@media (max-width: 360px) { .brand img { width: 124px; } }
+@media (min-width: 1021px) and (min-height: 540px) { .brand img { width: 12rem; } }
+
+/* ===== Theme taken from the logo: deep maroon, logo red, warm pale pink ===== */
+:root { --deep: #4a120e; --sky: #a51c1f; --accent: #a51c1f; --wall: #f8f0ee; --ink: #2a0c0a; --muted: #6b4f4c; }
+.sample { background: #2a0c0a; }
+.field label, .quote-total span, footer dt { color: #f1d3cf; }
+footer dl div { border-color: #ffffff33; }
+/* on maroon, a red button would not stand out, so those buttons are white */
+.quote-form .btn, footer .btn { background: #fff; color: var(--deep); }
+.quote-form .btn:hover, footer .btn:hover { background: #f8e3e0; }
+.quote-form :focus-visible, footer :focus-visible { outline-color: #fff; }
+.stepper button:hover { background: #f8e3e0; }
+.services dl div { border-color: var(--deep); }
+.extra div, th, td { border-color: #e7d6d3; }
+thead th { border-color: var(--deep); }
+tbody tr:hover { background: var(--wall); }
+.top { border-color: #eddcd9; }
+.top-call { border-color: var(--deep); color: var(--deep); }
+.top nav a { color: var(--ink); }
+.hero h1 { color: var(--deep); }
+.tabs { border-color: var(--deep); }
+::selection { background: var(--accent); color: #fff; }
+html { accent-color: var(--accent); caret-color: var(--accent); scrollbar-color: #b88f8b var(--wall); }
+a { text-underline-offset: .18em; }
+.about blockquote { color: var(--deep); }
+.about blockquote .q { color: var(--accent); }
+.problems li::before { font-variant-numeric: tabular-nums; }
+@media (max-width: 820px) { .hero { background: #fbf6f5; } }
