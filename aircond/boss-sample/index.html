@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contoh reka bentuk | Boss Aircond Solution</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17191d">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#utama">Terus ke kandungan</a>
+<p class="sample">Contoh reka bentuk untuk semakan Boss Aircond Solution. Bukan laman rasmi. Semua gambar ialah gambar contoh.</p>
+
+<header class="top">
+  <a class="brand" href="#utama"><span class="mark" aria-hidden="true">B</span> Boss Aircond <span class="brand-sub">Solution</span></a>
+  <nav aria-label="Menu utama">
+    <a href="#harga">Harga</a>
+    <a href="#pasang">Caj pasang</a>
+    <a href="#servis">Servis</a>
+    <a href="#masalah">Masalah aircond</a>
+    <a href="#hubungi">Hubungi</a>
+  </nav>
+  <a class="top-call" href="tel:+60126089051">012-608 9051</a>
+</header>
+
+<main id="utama">
+  <div class="first">
+  <section class="hero">
+    <img class="hero-photo" src="images/hero.webp" width="2200" height="1468" alt="Unit luar aircond dipasang pada dinding putih" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Aircond rumah dan komersial, kami uruskan.</h1>
+      <p>Pasang, servis, cuci kimia, overhaul dan baiki aircond. Harga jelas untuk setiap saiz unit.</p>
+      <a class="btn" href="#harga">Lihat semua harga</a>
+    </div>
+  </section>
+
+  <section class="quote" id="kira" aria-labelledby="kira-tajuk">
+    <form class="quote-form" id="quote">
+      <h2 id="kira-tajuk">Kira harga anda</h2>
+      <div class="field">
+        <label for="q-kerja">Jenis kerja</label>
+        <select id="q-kerja"></select>
+      </div>
+      <div class="field">
+        <label for="q-jenis">Jenis unit</label>
+        <select id="q-jenis">
+          <option value="dinding">Dinding</option>
+          <option value="siling">Siling (cassette atau expose)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="q-hp">Saiz</label>
+        <select id="q-hp"></select>
+      </div>
+      <div class="field field-unit">
+        <label for="q-unit">Bilangan unit</label>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Kurangkan unit">&minus;</button>
+          <input id="q-unit" type="number" inputmode="numeric" min="1" max="20" value="1">
+          <button type="button" data-step="1" aria-label="Tambah unit">+</button>
+        </div>
+      </div>
+      <p class="quote-total" aria-live="polite"><span>Anggaran</span> <output id="q-total">RM 90</output></p>
+      <a class="btn" id="q-send" href="https://wa.me/60166669051" target="_blank" rel="noopener">Tempah di WhatsApp</a>
+    </form>
+  </section>
+  </div>
+
+  <section class="prices wrap" id="harga">
+    <div class="prices-head">
+      <h2>Harga setiap unit</h2>
+      <p>Pilih jenis unit untuk melihat harganya. Untuk FCU, CCU dan unit lain, hubungi kami untuk sebut harga.</p>
+      <div class="tabs" role="tablist" aria-label="Jenis unit">
+        <button type="button" role="tab" id="tab-dinding" aria-controls="panel-dinding" aria-selected="true">Unit dinding</button>
+        <button type="button" role="tab" id="tab-siling" aria-controls="panel-siling" aria-selected="false" tabindex="-1">Unit siling</button>
+      </div>
+    </div>
+    <!-- Harga dari laman Boss Aircond Solution. The calculator above reads its numbers from these two tables. -->
+    <div class="table-scroll" id="panel-dinding" role="tabpanel" aria-labelledby="tab-dinding" tabindex="0">
+    <table data-unit="dinding">
+      <thead>
+        <tr><th scope="col">Jenis kerja</th><th scope="col">1.0 HP</th><th scope="col">1.5 HP</th><th scope="col">2.0 HP</th><th scope="col">2.5 HP</th><th scope="col">3.0 HP</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Servis biasa</th><td>RM 90</td><td>RM 90</td><td>RM 120</td><td>RM 120</td><td>RM 120</td></tr>
+        <tr><th scope="row">Cuci kimia</th><td>RM 130</td><td>RM 150</td><td>RM 180</td><td>RM 230</td><td>RM 280</td></tr>
+        <tr><th scope="row">Overhaul</th><td>RM 230</td><td>RM 250</td><td>RM 280</td><td>RM 330</td><td>RM 380</td></tr>
+        <tr><th scope="row">Pasang unit</th><td>RM 300</td><td>RM 350</td><td>RM 400</td><td>RM 450</td><td>RM 550</td></tr>
+        <tr><th scope="row">Buka unit</th><td>RM 120</td><td>RM 120</td><td>RM 150</td><td>RM 150</td><td>RM 200</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="table-scroll" id="panel-siling" role="tabpanel" aria-labelledby="tab-siling" tabindex="0" hidden>
+    <table data-unit="siling">
+      <thead>
+        <tr><th scope="col">Jenis kerja</th><th scope="col">2.0 HP</th><th scope="col">2.5 HP</th><th scope="col">3.0 HP</th><th scope="col">4.0 HP</th><th scope="col">5.0 HP</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Servis biasa</th><td>RM 120</td><td>RM 120</td><td>RM 150</td><td>RM 150</td><td>RM 150</td></tr>
+        <tr><th scope="row">Cuci kimia</th><td>RM 300</td><td>RM 350</td><td>RM 400</td><td>RM 500</td><td>RM 600</td></tr>
+        <tr><th scope="row">Overhaul</th><td>RM 450</td><td>RM 500</td><td>RM 550</td><td>RM 600</td><td>RM 750</td></tr>
+        <tr><th scope="row">Pasang unit</th><td>RM 500</td><td>RM 600</td><td>RM 700</td><td>RM 800</td><td>RM 900</td></tr>
+        <tr><th scope="row">Buka unit</th><td>RM 180</td><td>RM 180</td><td>RM 280</td><td>RM 350</td><td>RM 380</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="setup" id="pasang">
+    <div class="wrap setup-grid">
+      <div>
+        <h2>Caj pasang sudah termasuk</h2>
+        <ul class="included">
+          <li><b>6 kaki</b> paip tembaga dari unit dalam ke unit luar</li>
+          <li><b>10 kaki</b> wayar elektrik dari plug terdekat</li>
+          <li><b>Bracket</b> untuk unit luar</li>
+          <li><b>10 kaki</b> paip air</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Caj tambahan</h3>
+        <dl class="extra">
+          <div><dt>Paip tembaga 1.0 &amp; 1.5 HP <small>(2 &amp; 3 hun)</small></dt><dd>RM 18 sekaki</dd></div>
+          <div><dt>Paip tembaga 1.5 &amp; 2.0 HP <small>(2 &amp; 4 hun)</small></dt><dd>RM 25 sekaki</dd></div>
+          <div><dt>Paip tembaga 2.5 HP <small>(2 &amp; 4 hun)</small></dt><dd>RM 25 sekaki</dd></div>
+          <div><dt>Paip tembaga 2.5 HP <small>(2 &amp; 5 hun)</small></dt><dd>RM 28 sekaki</dd></div>
+          <div><dt>Penebat 1/2 inci</dt><dd>+ RM 1 sekaki</dd></div>
+          <div><dt>Paip air 15 mm / 20 mm</dt><dd>RM 3 / RM 5 sekaki</dd></div>
+          <div><dt>Wayar, casing dan suis dari plug terdekat</dt><dd>RM 180</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="services wrap" id="servis">
+    <div class="services-head">
+      <h2>Kerja yang kami buat</h2>
+      <p>Untuk rumah, pejabat dan premis komersial, semua jenama dan jenis aircond.</p>
+    </div>
+    <dl>
+      <div><dt>Pasang, pindah dan buka</dt><dd>Juruteknik berpengalaman memasang unit baru, memindahkan unit lama dan membukanya dengan selamat.</dd></div>
+      <div><dt>Servis biasa</dt><dd>Penyelenggaraan pencegahan. Kami periksa dan cuci filter, coil, kipas, saluran air, paip dan compressor.</dd></div>
+      <div><dt>Cuci kimia</dt><dd>Unit dibuka sepenuhnya dan setiap bahagian direndam dalam cecair kimia. Elok dibuat sekurang-kurangnya setahun sekali.</dd></div>
+      <div><dt>Overhaul</dt><dd>Bahagian yang haus diganti baru supaya unit tahan lebih lama. Kami beritahu dahulu jika unit baru lebih berbaloi.</dd></div>
+      <div><dt>Baiki dan cari punca</dt><dd>Aircond rosak siang atau malam? Kami cari puncanya dan baiki secepat mungkin.</dd></div>
+    </dl>
+  </section>
+
+  <section class="signs" id="masalah">
+    <div class="wrap signs-grid">
+      <h2>Enam masalah aircond yang paling biasa</h2>
+      <ol class="problems">
+        <li>Tidak boleh dihidupkan</li>
+        <li>Tidak cukup sejuk</li>
+        <li>Air menitis</li>
+        <li>Berbunyi bising</li>
+        <li>Hidup dan mati berulang kali</li>
+        <li>Kipas unit luar atau dalam tidak berpusing</li>
+      </ol>
+      <div class="signs-side">
+        <img src="images/unit-dalam.webp" width="1200" height="800" alt="Unit dalam aircond pada dinding putih" loading="lazy">
+        <p>Aircond boleh tahan sehingga 15 tahun jika dijaga dengan baik. Kami cadangkan unit baru selepas lebih kurang 10 tahun. Jangan baiki sendiri tanpa latihan teknikal: <a href="https://wa.me/60166669051?text=Salam%20Boss%20Aircond%2C%20aircond%20saya%20ada%20masalah." target="_blank" rel="noopener">hubungi kami di WhatsApp</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about wrap" id="tentang">
+    <img src="images/juruteknik.webp" width="1400" height="996" alt="Juruteknik memeriksa unit luar aircond" loading="lazy">
+    <div>
+      <p class="kicker">Pakar aircond rumah dan komersial</p>
+      <blockquote lang="en">&ldquo;Lets us do the hustle, to keep you chill and cool&rdquo;</blockquote>
+      <p>Boss Aircond Solution beroperasi dari Bandar Seri Putra, Bangi. Ada sebarang pertanyaan? Telefon kami di 012-608 9051 atau 016-666 9051, atau e-mel admin@bossaircondsolution.com.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="hubungi">
+  <img src="images/ruang-tamu.webp" width="1400" height="934" alt="Ruang tamu dengan aircond di dinding" loading="lazy">
+  <div class="foot-text">
+    <h2>Hubungi kami</h2>
+    <p class="foot-phone"><a href="tel:+60126089051">012-608 9051</a></p>
+    <a class="btn" href="https://wa.me/60166669051?text=Salam%20Boss%20Aircond%2C%20saya%20mahu%20tempah%20servis%20aircond." target="_blank" rel="noopener">Hantar WhatsApp</a>
+    <dl>
+      <div><dt>Telefon</dt><dd><a href="tel:+60126089051">012-608 9051</a> &nbsp;/&nbsp; <a href="tel:+60166669051">016-666 9051</a></dd></div>
+      <div><dt>Alamat</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=23A%20Jalan%20Seri%20Putra%203R%2C%20Bandar%20Seri%20Putra%2C%2043000%20Kajang%2C%20Selangor" target="_blank" rel="noopener">No. 23A, Jalan Seri Putra 3R, Bandar Seri Putra, Bangi, 43000 Kajang, Selangor</a></dd></div>
+      <div><dt>E-mel</dt><dd><a href="mailto:admin@bossaircondsolution.com">admin@bossaircondsolution.com</a></dd></div>
+    </dl>
+  </div>
+</footer>
+
+<div class="dock">
+  <a href="tel:+60126089051">Telefon</a>
+  <a class="dock-wa" href="https://wa.me/60166669051?text=Salam%20Boss%20Aircond%2C%20saya%20mahu%20tempah%20servis%20aircond." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script src="site.js"></script>
+</body>
+</html>
